@@ -1,0 +1,32 @@
+# Arduino
+*.hex
+*.elf
+*.bin
+*.eep
+*.lst
+*.map
+
+# Build
+build/
+bin/
+obj/
+*.o
+*.d
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compiled tests
+tests
+*.exe
+
+# Unity build
+test/build/
